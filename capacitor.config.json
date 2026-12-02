@@ -1,0 +1,9 @@
+{
+  "appId": "id.bibit.investasi",
+  "appName": "bibit",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#ffffff"
+  }
+}
