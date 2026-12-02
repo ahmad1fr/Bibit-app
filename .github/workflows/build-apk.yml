@@ -22,14 +22,45 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
+      - name: Locate project root
+        id: root
+        run: |
+          if [ -f "package.json" ]; then
+            echo "dir=." >> $GITHUB_OUTPUT
+          else
+            FOUND=$(find . -maxdepth 3 -name "package.json" | head -n 1)
+            if [ -z "$FOUND" ]; then
+              echo "ERROR: package.json tidak ditemukan. Pastikan isi folder ZIP sudah diekstrak dan di-upload ke repository."
+              exit 1
+            fi
+            echo "dir=$(dirname "$FOUND")" >> $GITHUB_OUTPUT
+          fi
+
       - name: Install dependencies & generate Android project
+        working-directory: ${{ steps.root.outputs.dir }}
         run: |
           npm install
           npx cap add android
-          npx capacitor-assets generate --android
           npx cap sync android
 
+      - name: Apply bibit launcher icons
+        working-directory: ${{ steps.root.outputs.dir }}
+        run: |
+          ICON_SRC="assets/icon-only.png"
+          if [ ! -f "$ICON_SRC" ]; then ICON_SRC="www/icon-512.png"; fi
+          if [ -f "$ICON_SRC" ]; then
+            rm -rf android/app/src/main/res/mipmap-anydpi-v26
+            for pair in "mipmap-mdpi:48" "mipmap-hdpi:72" "mipmap-xhdpi:96" "mipmap-xxhdpi:144" "mipmap-xxxhdpi:192"; do
+              DIR="android/app/src/main/res/${pair%%:*}"
+              SIZE="${pair##*:}"
+              mkdir -p "$DIR"
+              convert "$ICON_SRC" -resize "${SIZE}x${SIZE}" "$DIR/ic_launcher.png"
+              convert "$ICON_SRC" -resize "${SIZE}x${SIZE}" "$DIR/ic_launcher_round.png"
+            done
+          fi
+
       - name: Build Debug APK
+        working-directory: ${{ steps.root.outputs.dir }}
         run: |
           cd android
           chmod +x gradlew
@@ -39,4 +70,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: bibit-debug-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: "**/android/app/build/outputs/apk/debug/app-debug.apk"
