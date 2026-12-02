@@ -1,0 +1,2963 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>bibit — Investasi Cerdas &amp; Terencana</title>
+    <meta name="theme-color" content="#059669">
+    <link rel="icon" type="image/png" href="data:image/png;base64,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">
+    <style>
+        /* Design tokens & theme variables */
+        :root {
+            --brand: #059669;
+            --brand-dark: #047857;
+            --brand-soft: rgba(5, 150, 105, 0.14);
+            --outer-bg: #e2e8f0;
+            --app-bg: #f8fafc;
+            --card-bg: #ffffff;
+            --subtle-bg: #f1f5f9;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+            --shadow-md: 0 12px 24px -8px rgba(15, 23, 42, 0.14);
+        }
+
+        body.dark-theme {
+            --outer-bg: #020617;
+            --app-bg: #0b1120;
+            --card-bg: #131c31;
+            --subtle-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: #1e293b;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+            --shadow-md: 0 12px 24px -8px rgba(0, 0, 0, 0.55);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--outer-bg);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        /* Mobile frame container */
+        .app-shell {
+            width: 100%;
+            max-width: 430px;
+            height: 100vh;
+            max-height: 900px;
+            background-color: var(--app-bg);
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.28);
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        @media (min-width: 480px) {
+            .app-shell {
+                height: 94vh;
+                border-radius: 36px;
+                border: 6px solid #1e293b;
+            }
+        }
+
+        /* Desktop status bar */
+        .status-bar {
+            display: none;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 24px 6px;
+            background-color: var(--card-bg);
+            font-size: 11px;
+            font-weight: 700;
+            user-select: none;
+            flex-shrink: 0;
+        }
+
+        @media (min-width: 480px) {
+            .status-bar {
+                display: flex;
+            }
+        }
+
+        .notch-pill {
+            width: 84px;
+            height: 16px;
+            background: #0f172a;
+            border-radius: 999px;
+        }
+
+        /* Top header */
+        .top-header {
+            background-color: var(--card-bg);
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-shrink: 0;
+            z-index: 20;
+        }
+
+        .brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .brand-logo-box {
+            width: 40px;
+            height: 40px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 10px var(--brand-soft);
+        }
+
+        .brand-text-wrap {
+            min-width: 0;
+        }
+
+        .brand-title-row {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .brand-name {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .verified-dot {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: var(--brand-soft);
+            color: var(--brand);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .brand-tagline {
+            font-size: 11px;
+            color: var(--text-muted);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-top: 1px;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .icon-btn {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            background-color: var(--subtle-bg);
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            position: relative;
+            transition: transform 0.15s ease, border-color 0.15s ease;
+        }
+
+        .icon-btn:active {
+            transform: scale(0.93);
+        }
+
+        .notif-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: var(--brand);
+            position: absolute;
+            top: 7px;
+            right: 7px;
+        }
+
+        .header-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            background-color: var(--brand-soft);
+            color: var(--brand);
+            font-size: 17px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+
+        /* Toast notification */
+        .toast-pill {
+            position: fixed;
+            top: 70px;
+            left: 50%;
+            transform: translate(-50%, -12px);
+            background-color: var(--card-bg);
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-md);
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 60;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        .toast-pill.show {
+            opacity: 1;
+            transform: translate(-50%, 0);
+        }
+
+        /* Main scroll area */
+        .main-scroll {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px 16px 96px;
+            scrollbar-width: none;
+        }
+
+        .main-scroll::-webkit-scrollbar {
+            display: none;
+        }
+
+        .tab-panel {
+            display: none;
+            animation: fadeSlide 0.2s ease-out;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeSlide {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Balance card styles */
+        .balance-card {
+            border-radius: 24px;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.25s ease;
+            margin-bottom: 14px;
+        }
+
+        .balance-card.style-gradient {
+            background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+            color: #ffffff;
+            box-shadow: 0 12px 24px -8px var(--brand-soft);
+        }
+
+        .balance-card.style-minimal {
+            background-color: var(--card-bg);
+            color: var(--text-main);
+            border: 1.5px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .balance-card.style-glass {
+            background: linear-gradient(135deg, var(--brand-soft), var(--card-bg));
+            color: var(--text-main);
+            border: 1.5px solid var(--brand);
+            box-shadow: var(--shadow-md);
+        }
+
+        .balance-card.style-executive {
+            background: linear-gradient(145deg, #0f172a, #1e293b);
+            color: #f8fafc;
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            box-shadow: 0 14px 28px -8px rgba(15, 23, 42, 0.6);
+        }
+
+        .balance-card.style-executive .accent-gold {
+            color: #fbbf24;
+        }
+
+        .card-orb {
+            position: absolute;
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.09);
+            top: -35px;
+            right: -30px;
+            pointer-events: none;
+        }
+
+        .balance-label-row {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 500;
+            opacity: 0.88;
+        }
+
+        .eye-toggle-btn {
+            background: transparent;
+            border: none;
+            color: inherit;
+            cursor: pointer;
+            padding: 4px;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .eye-toggle-btn:hover {
+            background: rgba(128, 128, 128, 0.15);
+        }
+
+        .balance-amount {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin: 8px 0 16px;
+            word-break: break-word;
+        }
+
+        .balance-footer {
+            padding-top: 14px;
+            border-top: 1px solid rgba(128, 128, 128, 0.22);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 10px;
+        }
+
+        .balance-sub-label {
+            font-size: 11px;
+            opacity: 0.78;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .balance-profit-val {
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .return-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 3px 9px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 800;
+            background: rgba(255, 255, 255, 0.18);
+        }
+
+        .style-minimal .return-pill,
+        .style-glass .return-pill {
+            background: var(--brand-soft);
+            color: var(--brand);
+        }
+
+        /* Quick actions */
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 12px 8px;
+            margin-bottom: 18px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .action-item {
+            background: transparent;
+            border: none;
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        .action-item:active .action-icon {
+            transform: scale(0.91);
+        }
+
+        .action-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.15s ease;
+        }
+
+        .action-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        /* Section headers & cards */
+        .section-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .section-sub {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-top: 1px;
+        }
+
+        .link-btn {
+            background: transparent;
+            border: none;
+            color: var(--brand);
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .asset-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .asset-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 18px;
+            padding: 14px;
+            cursor: pointer;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.15s ease, border-color 0.15s ease;
+        }
+
+        .asset-card:hover {
+            border-color: var(--brand);
+        }
+
+        .asset-card:active {
+            transform: scale(0.985);
+        }
+
+        .asset-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .asset-info-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .asset-emoji-box {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .asset-name {
+            font-size: 13px;
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .asset-cat-badge {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 6px;
+            margin-top: 3px;
+        }
+
+        .asset-bottom {
+            margin-top: 12px;
+            padding-top: 10px;
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .asset-val-label {
+            font-size: 10px;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .asset-val-num {
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .asset-profit-num {
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .text-gain { color: #10b981; }
+        .text-loss { color: #f43f5e; }
+
+        .surface-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 22px;
+            padding: 16px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 14px;
+        }
+
+        /* Donut chart */
+        .donut-wrap {
+            position: relative;
+            width: 180px;
+            height: 180px;
+            margin: 8px auto 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .donut-center {
+            position: absolute;
+            text-align: center;
+            pointer-events: none;
+        }
+
+        .legend-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .legend-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 9px 12px;
+            border-radius: 12px;
+            background-color: var(--subtle-bg);
+            font-size: 12px;
+        }
+
+        .legend-left {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+        }
+
+        .legend-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        /* Form controls */
+        .field-group {
+            margin-bottom: 14px;
+        }
+
+        .field-label-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .text-input, .select-input {
+            width: 100%;
+            padding: 10px 12px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            background-color: var(--subtle-bg);
+            color: var(--text-main);
+            font-size: 13px;
+            font-weight: 600;
+            outline: none;
+            transition: border-color 0.15s ease;
+        }
+
+        .text-input:focus, .select-input:focus {
+            border-color: var(--brand);
+        }
+
+        input[type="range"] {
+            width: 100%;
+            accent-color: var(--brand);
+            cursor: pointer;
+        }
+
+        .preset-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+
+        .chip-btn {
+            padding: 5px 10px;
+            border-radius: 9px;
+            border: 1px solid var(--border-color);
+            background-color: var(--subtle-bg);
+            color: var(--text-main);
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .chip-btn:active {
+            transform: scale(0.95);
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .grid-5 {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 6px;
+        }
+
+        .option-box {
+            padding: 9px 6px;
+            border-radius: 12px;
+            border: 1.5px solid var(--border-color);
+            background-color: var(--subtle-bg);
+            color: var(--text-main);
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            text-align: center;
+            transition: border-color 0.15s ease, background-color 0.15s ease;
+        }
+
+        .option-box.selected {
+            border-color: var(--brand);
+            background-color: var(--brand-soft);
+            color: var(--brand);
+        }
+
+        .btn-primary {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 14px;
+            border: none;
+            background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 12px var(--brand-soft);
+            transition: transform 0.15s ease;
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary {
+            padding: 10px 14px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            background-color: var(--subtle-bg);
+            color: var(--text-main);
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .btn-danger {
+            padding: 10px 14px;
+            border-radius: 12px;
+            border: none;
+            background-color: rgba(244, 63, 94, 0.14);
+            color: #f43f5e;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        /* Profile & settings menu */
+        .profile-banner {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 22px;
+            padding: 16px;
+            margin-bottom: 14px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .profile-avatar-lg {
+            width: 56px;
+            height: 56px;
+            border-radius: 18px;
+            background-color: var(--brand-soft);
+            color: var(--brand);
+            font-size: 26px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .menu-card {
+            width: 100%;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 14px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            text-align: left;
+            color: var(--text-main);
+            box-shadow: var(--shadow-sm);
+            transition: border-color 0.15s ease, transform 0.15s ease;
+        }
+
+        .menu-card:hover {
+            border-color: var(--brand);
+        }
+
+        .menu-card:active {
+            transform: scale(0.985);
+        }
+
+        .menu-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .menu-icon-box {
+            width: 42px;
+            height: 42px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .subview-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+            gap: 10px;
+        }
+
+        .back-btn {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            background-color: var(--card-bg);
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        /* Bottom navigation bar */
+        .bottom-nav {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 8px 6px 12px;
+            z-index: 30;
+        }
+
+        .nav-item {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 4px;
+            transition: color 0.15s ease;
+        }
+
+        .nav-item.active {
+            color: var(--brand);
+        }
+
+        /* Modals */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(15, 23, 42, 0.55);
+            backdrop-filter: blur(3px);
+            display: none;
+            align-items: flex-end;
+            justify-content: center;
+            z-index: 50;
+            padding: 12px;
+        }
+
+        .modal-backdrop.open {
+            display: flex;
+        }
+
+        @media (min-width: 480px) {
+            .modal-backdrop {
+                align-items: center;
+            }
+        }
+
+        .modal-sheet {
+            width: 100%;
+            max-width: 400px;
+            max-height: 84vh;
+            overflow-y: auto;
+            background-color: var(--card-bg);
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 18px;
+            box-shadow: var(--shadow-md);
+            animation: fadeSlide 0.2s ease-out;
+        }
+
+        .modal-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+        }
+
+        .modal-title {
+            font-size: 16px;
+            font-weight: 800;
+        }
+
+        /* 6-digit PIN lock screen overlay */
+        .pin-lock-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: linear-gradient(160deg, #0b1120 0%, #0f172a 55%, #06281e 100%);
+            color: #f8fafc;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            padding: 36px 22px 32px;
+            user-select: none;
+        }
+
+        .pin-lock-overlay.hidden {
+            display: none !important;
+        }
+
+        .pin-header-block {
+            text-align: center;
+            margin-top: 16px;
+            max-width: 320px;
+            width: 100%;
+        }
+
+        .pin-brand-badge {
+            width: 56px;
+            height: 56px;
+            border-radius: 18px;
+            margin: 0 auto 14px;
+            background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .pin-title {
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+
+        .pin-subtitle {
+            font-size: 12px;
+            color: #94a3b8;
+            margin-top: 6px;
+            line-height: 1.45;
+        }
+
+        .pin-dots-row {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 26px 0 12px;
+        }
+
+        .pin-dot {
+            width: 15px;
+            height: 15px;
+            border-radius: 999px;
+            border: 2px solid #475569;
+            background: transparent;
+            transition: transform 0.14s ease, background-color 0.14s ease, border-color 0.14s ease;
+        }
+
+        .pin-dot.filled {
+            background-color: var(--brand);
+            border-color: var(--brand);
+            transform: scale(1.12);
+        }
+
+        .pin-error-text {
+            min-height: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #fb7185;
+        }
+
+        .pin-keypad {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            max-width: 300px;
+            width: 100%;
+            margin-bottom: 8px;
+        }
+
+        .pin-key {
+            height: 60px;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background-color: rgba(255, 255, 255, 0.06);
+            color: #f8fafc;
+            font-size: 21px;
+            font-weight: 800;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.12s ease, background-color 0.12s ease;
+        }
+
+        .pin-key:active {
+            transform: scale(0.94);
+            background-color: rgba(255, 255, 255, 0.18);
+        }
+
+        .pin-key.pin-action {
+            font-size: 13px;
+            font-weight: 700;
+            color: #cbd5e1;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+    </style>
+<script src="/_aistudio-iframe.js?v=659ba4cc"></script></head>
+<body>
+
+    <!-- Layar Kunci PIN 6 Digit -->
+    <div class="pin-lock-overlay" id="pinLockScreen" aria-live="polite">
+        <div class="pin-header-block">
+            <div class="pin-brand-badge" id="pinBrandBadge"></div>
+            <div class="pin-title" id="pinScreenTitle">Masukkan PIN</div>
+            <p class="pin-subtitle" id="pinScreenSubtitle">Masukkan 6 digit PIN untuk membuka aplikasi</p>
+
+            <div class="pin-dots-row" id="pinDotsRow">
+                <span class="pin-dot"></span>
+                <span class="pin-dot"></span>
+                <span class="pin-dot"></span>
+                <span class="pin-dot"></span>
+                <span class="pin-dot"></span>
+                <span class="pin-dot"></span>
+            </div>
+
+            <div class="pin-error-text" id="pinErrorText"></div>
+        </div>
+
+        <div class="pin-keypad">
+            <button type="button" class="pin-key" onclick="pressPinDigit('1')">1</button>
+            <button type="button" class="pin-key" onclick="pressPinDigit('2')">2</button>
+            <button type="button" class="pin-key" onclick="pressPinDigit('3')">3</button>
+            <button type="button" class="pin-key" onclick="pressPinDigit('4')">4</button>
+            <button type="button" class="pin-key" onclick="pressPinDigit('5')">5</button>
+            <button type="button" class="pin-key" onclick="pressPinDigit('6')">6</button>
+            <button type="button" class="pin-key" onclick="pressPinDigit('7')">7</button>
+            <button type="button" class="pin-key" onclick="pressPinDigit('8')">8</button>
+            <button type="button" class="pin-key" onclick="pressPinDigit('9')">9</button>
+            <button type="button" class="pin-key pin-action" onclick="clearPinInput()">Hapus</button>
+            <button type="button" class="pin-key" onclick="pressPinDigit('0')">0</button>
+            <button type="button" class="pin-key pin-action" onclick="backspacePinDigit()">&#9003;</button>
+        </div>
+    </div>
+
+    <!-- Kontainer Utama Aplikasi -->
+    <div class="app-shell" id="mainAppShell">
+        <!-- Status Bar Dekoratif -->
+        <div class="status-bar">
+            <span id="statusClock">09:41</span>
+            <div class="notch-pill"></div>
+            <div style="display:flex;align-items:center;gap:5px;">
+                <span>5G</span>
+                <svg width="16" height="10" viewBox="0 0 16 10" fill="none">
+                    <rect x="0.5" y="0.5" width="13" height="9" rx="2" stroke="currentColor"/>
+                    <rect x="2" y="2" width="10" height="6" rx="1" fill="var(--brand)"/>
+                    <rect x="14.5" y="3" width="1.5" height="4" rx="0.5" fill="currentColor"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Top Header -->
+        <header class="top-header">
+            <div class="brand-wrap">
+                <div class="brand-logo-box" id="headerLogoContainer"></div>
+                <div class="brand-text-wrap">
+                    <div class="brand-title-row">
+                        <span class="brand-name" id="headerAppName">bibit</span>
+                        <span class="verified-dot" title="Terverifikasi">
+                            <svg width="10" height="10" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="brand-tagline" id="headerTagline">Investasi Cerdas &amp; Terencana</div>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <button type="button" class="icon-btn" onclick="openHistoryModal()" title="Riwayat &amp; Notifikasi">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"/>
+                    </svg>
+                    <span class="notif-dot"></span>
+                </button>
+                <div class="header-avatar" id="headerAvatarBtn" onclick="switchTab('profil')" title="Profil Pengguna">&#128526;</div>
+            </div>
+        </header>
+
+        <!-- Toast Feedback -->
+        <div class="toast-pill" id="toastPill">
+            <span style="width:8px;height:8px;border-radius:50%;background:var(--brand);"></span>
+            <span id="toastText">Tersimpan</span>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="main-scroll" id="mainScroll">
+
+            <!-- TAB 1: HOME -->
+            <section id="tab-home" class="tab-panel active">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                    <div style="font-size:12px;color:var(--text-muted);">
+                        Halo, <strong id="homeUserName" style="color:var(--text-main);font-weight:800;">Investor Santuy</strong>
+                    </div>
+                    <span style="font-size:10px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--brand-soft);color:var(--brand);">
+                        Portofolio Aktif
+                    </span>
+                </div>
+
+                <!-- Kartu Saldo Utama (Read-Only di Beranda) -->
+                <div class="balance-card style-gradient" id="heroBalanceCard">
+                    <div class="card-orb"></div>
+                    <div class="balance-label-row">
+                        <span>Total Nilai Portofolio</span>
+                        <button type="button" class="eye-toggle-btn" onclick="toggleMaskBalance()" title="Sembunyikan atau Tampilkan Saldo">
+                            <svg id="iconEyeOpen" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <svg id="iconEyeClosed" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.98 8.223A10.477 10.477 0 001.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.45 10.45 0 0112 4.5c4.756 0 8.773 3.162 10.065 7.498a10.523 10.523 0 01-4.293 5.774M6.228 6.228L3 3m3.228 3.228l3.65 3.65m7.894 7.894L21 21m-3.228-3.228l-3.65-3.65m0 0a3 3 0 10-4.243-4.243m4.242 4.242L9.88 9.88"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="balance-amount accent-gold" id="homeTotalBalance">Rp 0</div>
+
+                    <div class="balance-footer">
+                        <div>
+                            <span class="balance-sub-label">Total Keuntungan</span>
+                            <span class="balance-profit-val" id="homeTotalProfit">+Rp 0</span>
+                        </div>
+                        <div style="text-align:right;">
+                            <span class="balance-sub-label">Imbal Hasil</span>
+                            <span class="return-pill" id="homeReturnBadge">&#9650; 0.00%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 Tombol Aksi Cepat -->
+                <div class="quick-actions">
+                    <button type="button" class="action-item" onclick="openTradeModal('topup')">
+                        <div class="action-icon" style="background:var(--brand-soft);color:var(--brand);">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                        <span class="action-label">Top Up</span>
+                    </button>
+
+                    <button type="button" class="action-item" onclick="openTradeModal('withdraw')">
+                        <div class="action-icon" style="background:rgba(245,158,11,0.14);color:#d97706;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/>
+                            </svg>
+                        </div>
+                        <span class="action-label">Tarik Dana</span>
+                    </button>
+
+                    <button type="button" class="action-item" onclick="openHistoryModal()">
+                        <div class="action-icon" style="background:rgba(14,165,233,0.14);color:#0284c7;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <span class="action-label">Riwayat</span>
+                    </button>
+
+                    <button type="button" class="action-item" onclick="switchTab('proyeksi')">
+                        <div class="action-icon" style="background:rgba(139,92,246,0.14);color:#7c3aed;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941"/>
+                            </svg>
+                        </div>
+                        <span class="action-label">Proyeksi</span>
+                    </button>
+                </div>
+
+                <!-- Daftar Portofolio -->
+                <div class="section-head">
+                    <div>
+                        <div class="section-title">Portofolio Saya</div>
+                        <div class="section-sub">Ketuk aset untuk melihat rincian NAB &amp; kinerja</div>
+                    </div>
+                    <button type="button" class="link-btn" onclick="switchTab('portofolio')">Alokasi</button>
+                </div>
+
+                <div class="asset-list" id="homeAssetList"></div>
+            </section>
+
+            <!-- TAB 2: PORTOFOLIO -->
+            <section id="tab-portofolio" class="tab-panel">
+                <div class="section-head">
+                    <div>
+                        <div class="section-title" style="font-size:18px;">Alokasi Portofolio</div>
+                        <div class="section-sub">Distribusi dana berdasarkan kelas aset</div>
+                    </div>
+                    <button type="button" class="btn-secondary" onclick="openHistoryModal()">Riwayat</button>
+                </div>
+
+                <div class="surface-card">
+                    <div class="donut-wrap">
+                        <svg id="donutSvg" width="176" height="176" viewBox="0 0 180 180" style="transform:rotate(-90deg);"></svg>
+                        <div class="donut-center">
+                            <span style="font-size:10px;color:var(--text-muted);font-weight:700;display:block;">TOTAL ASET</span>
+                            <strong id="donutAssetCount" style="font-size:14px;font-weight:800;">4 Produk</strong>
+                        </div>
+                    </div>
+                    <div class="legend-list" id="portfolioLegendList"></div>
+                </div>
+
+                <div class="section-head">
+                    <div class="section-title">Rincian Instrumen</div>
+                </div>
+                <div class="asset-list" id="portfolioAssetList"></div>
+            </section>
+
+            <!-- TAB 3: PROYEKSI -->
+            <section id="tab-proyeksi" class="tab-panel">
+                <div class="section-head">
+                    <div>
+                        <div class="section-title" style="font-size:18px;">Proyeksi Pertumbuhan</div>
+                        <div class="section-sub">Kalkulator investasi rutin &amp; bunga majemuk</div>
+                    </div>
+                </div>
+
+                <div class="balance-card style-gradient" id="projResultCard">
+                    <span style="font-size:12px;opacity:0.88;">Estimasi Nilai Akhir (<span id="projYearsLabel">10 Tahun</span>)</span>
+                    <div class="balance-amount" id="projFinalValue" style="font-size:26px;margin:6px 0 14px;">Rp 0</div>
+                    <div class="balance-footer">
+                        <div>
+                            <span class="balance-sub-label">Total Pokok Setoran</span>
+                            <span class="balance-profit-val" id="projPrincipalValue">Rp 0</span>
+                        </div>
+                        <div style="text-align:right;">
+                            <span class="balance-sub-label">Estimasi Keuntungan</span>
+                            <span class="balance-profit-val" id="projGainValue">+Rp 0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="surface-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--text-muted);margin-bottom:10px;">
+                        <span style="font-weight:700;">Grafik Pertumbuhan Tahunan</span>
+                        <div style="display:flex;gap:10px;">
+                            <span style="display:flex;align-items:center;gap:4px;"><span style="width:8px;height:8px;border-radius:2px;background:var(--brand);"></span>Total</span>
+                            <span style="display:flex;align-items:center;gap:4px;"><span style="width:8px;height:8px;border-radius:2px;background:#94a3b8;"></span>Pokok</span>
+                        </div>
+                    </div>
+                    <svg id="projectionBarSvg" viewBox="0 0 340 150" style="width:100%;height:150px;overflow:visible;"></svg>
+                </div>
+
+                <div class="surface-card">
+                    <div class="field-group">
+                        <div class="field-label-row">
+                            <span>Modal Awal (Rp)</span>
+                            <button type="button" class="link-btn" onclick="syncProjInitial()">Gunakan Saldo Saat Ini</button>
+                        </div>
+                        <input type="number" class="text-input" id="projInitialInput" min="0" step="100000" value="10000000" oninput="calculateProjection()">
+                    </div>
+
+                    <div class="field-group">
+                        <div class="field-label-row">
+                            <span>Setoran Bulanan</span>
+                            <span id="projMonthlyText" style="color:var(--brand);font-weight:800;">Rp 2.000.000</span>
+                        </div>
+                        <input type="range" id="projMonthlySlider" min="100000" max="50000000" step="100000" value="2000000" oninput="calculateProjection()">
+                    </div>
+
+                    <div class="field-group">
+                        <div class="field-label-row">
+                            <span>Durasi Investasi</span>
+                            <span id="projYearsText" style="color:var(--brand);font-weight:800;">10 Tahun</span>
+                        </div>
+                        <input type="range" id="projYearsSlider" min="1" max="30" step="1" value="10" oninput="calculateProjection()">
+                    </div>
+
+                    <div class="field-group" style="margin-bottom:0;">
+                        <div class="field-label-row">
+                            <span>Estimasi Return / Tahun</span>
+                            <span id="projRateText" style="color:var(--brand);font-weight:800;">10.0%</span>
+                        </div>
+                        <input type="range" id="projRateSlider" min="2" max="25" step="0.5" value="10" oninput="calculateProjection()">
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 4: PROFIL & PENGATURAN -->
+            <section id="tab-profil" class="tab-panel">
+
+                <!-- Menu Utama Profil -->
+                <div id="profilMenuView">
+                    <div class="section-head">
+                        <div>
+                            <div class="section-title" style="font-size:18px;">Profil &amp; Pengaturan</div>
+                            <div class="section-sub">Kelola portofolio, tema, keamanan &amp; preferensi</div>
+                        </div>
+                    </div>
+
+                    <div class="profile-banner">
+                        <div class="profile-avatar-lg" id="profilAvatarLarge">&#128526;</div>
+                        <div style="min-width:0;flex:1;">
+                            <div style="display:flex;align-items:center;gap:6px;">
+                                <strong id="profilNameText" style="font-size:16px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Investor Santuy</strong>
+                                <span style="font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--brand-soft);color:var(--brand);flex-shrink:0;">Investor</span>
+                            </div>
+                            <div id="profilSubText" style="font-size:12px;color:var(--text-muted);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+                                bibit &bull; Investasi Cerdas &amp; Terencana
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kelola Saldo & Portofolio -->
+                    <button type="button" class="menu-card" onclick="openProfilSubView('managePortfolioView')">
+                        <div class="menu-left">
+                            <div class="menu-icon-box" style="background:rgba(16,185,129,0.14);color:#059669;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a2.25 2.25 0 00-2.25-2.25H15a3 3 0 11-6 0H5.25A2.25 2.25 0 003 12m18 0v6a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 18v-6m18 0V9M3 12V9m18 0a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 9m18 0V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div style="font-size:14px;font-weight:800;">Kelola Saldo &amp; Portofolio</div>
+                                <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">Atur total saldo, preset cepat &amp; rincian aset</div>
+                            </div>
+                        </div>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/>
+                        </svg>
+                    </button>
+
+                    <!-- Pengaturan Tampilan -->
+                    <button type="button" class="menu-card" onclick="openProfilSubView('appearanceView')">
+                        <div class="menu-left">
+                            <div class="menu-icon-box" style="background:var(--brand-soft);color:var(--brand);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div style="font-size:14px;font-weight:800;">Pengaturan Tampilan</div>
+                                <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">Nama aplikasi, logo, tema warna, dark mode &amp; mata uang</div>
+                            </div>
+                        </div>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/>
+                        </svg>
+                    </button>
+
+                    <!-- Keamanan & PIN 6 Digit -->
+                    <button type="button" class="menu-card" onclick="openProfilSubView('pinSecurityView')">
+                        <div class="menu-left">
+                            <div class="menu-icon-box" style="background:rgba(245,158,11,0.14);color:#d97706;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div style="font-size:14px;font-weight:800;">Keamanan &amp; PIN 6 Digit</div>
+                                <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">Kunci layar sekarang, ganti PIN atau reset PIN</div>
+                            </div>
+                        </div>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/>
+                        </svg>
+                    </button>
+
+                    <!-- Reset Data Default -->
+                    <button type="button" class="menu-card" onclick="openModal('resetModal')">
+                        <div class="menu-left">
+                            <div class="menu-icon-box" style="background:rgba(244,63,94,0.14);color:#f43f5e;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div style="font-size:14px;font-weight:800;color:#f43f5e;">Reset Data Default</div>
+                                <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">Kembalikan saldo, aset &amp; tampilan ke awal</div>
+                            </div>
+                        </div>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Sub-view: Keamanan & PIN 6 Digit -->
+                <div id="pinSecurityView" class="hidden">
+                    <div class="subview-header">
+                        <div style="display:flex;align-items:center;gap:10px;">
+                            <button type="button" class="back-btn" onclick="backToProfilMenu()" title="Kembali">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/>
+                                </svg>
+                            </button>
+                            <div>
+                                <div style="font-size:16px;font-weight:800;">Keamanan &amp; PIN 6 Digit</div>
+                                <div style="font-size:11px;color:var(--text-muted);">Perlindungan akses sebelum membuka aplikasi</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="surface-card">
+                        <div style="font-size:11px;font-weight:800;color:var(--brand);text-transform:uppercase;margin-bottom:8px;">
+                            Status Kunci Aplikasi
+                        </div>
+                        <p style="font-size:12px;color:var(--text-muted);margin-bottom:14px;line-height:1.5;">
+                            PIN 6 digit tersimpan secara lokal di perangkat ini dan akan diminta saat aplikasi dibuka atau dikunci secara manual.
+                        </p>
+                        <div class="grid-2" style="margin-bottom:10px;">
+                            <button type="button" class="btn-primary" onclick="lockAppNow()">Kunci Sekarang</button>
+                            <button type="button" class="btn-secondary" onclick="startChangePinFlow()">Ganti PIN 6 Digit</button>
+                        </div>
+                        <button type="button" class="btn-danger" style="width:100%;" onclick="resetSavedPinFlow()">Reset / Buat Ulang PIN</button>
+                    </div>
+                </div>
+
+                <!-- Sub-view: Kelola Saldo & Portofolio -->
+                <div id="managePortfolioView" class="hidden">
+                    <div class="subview-header">
+                        <div style="display:flex;align-items:center;gap:10px;">
+                            <button type="button" class="back-btn" onclick="backToProfilMenu()" title="Kembali">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/>
+                                </svg>
+                            </button>
+                            <div>
+                                <div style="font-size:16px;font-weight:800;">Kelola Saldo &amp; Portofolio</div>
+                                <div style="font-size:11px;color:var(--text-muted);">Sesuaikan saldo keseluruhan atau per aset</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="surface-card">
+                        <div style="font-size:11px;font-weight:800;color:var(--brand);text-transform:uppercase;margin-bottom:8px;">
+                            1. Atur Total Saldo Keseluruhan
+                        </div>
+                        <p style="font-size:11px;color:var(--text-muted);margin-bottom:10px;">
+                            Mengubah total saldo akan menyesuaikan nilai setiap aset secara proporsional.
+                        </p>
+
+                        <div class="field-group">
+                            <div class="field-label-row">
+                                <span>Target Total Saldo (Basis Rp)</span>
+                            </div>
+                            <div style="display:flex;gap:8px;">
+                                <input type="number" class="text-input" id="customTotalInput" min="0" step="10000" placeholder="50000000">
+                                <button type="button" class="btn-primary" style="width:auto;white-space:nowrap;" onclick="applyCustomTotalBalance()">Terapkan</button>
+                            </div>
+                            <div class="preset-chips">
+                                <button type="button" class="chip-btn" onclick="quickScaleBalance(10000000)">10 Jt</button>
+                                <button type="button" class="chip-btn" onclick="quickScaleBalance(100000000)">100 Jt</button>
+                                <button type="button" class="chip-btn" onclick="quickScaleBalance(1000000000)">1 Miliar</button>
+                                <button type="button" class="chip-btn" onclick="quickScaleBalance(10000000000)">10 Miliar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="surface-card">
+                        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+                            <div style="font-size:11px;font-weight:800;color:var(--brand);text-transform:uppercase;">
+                                2. Edit Rincian Aset
+                            </div>
+                            <button type="button" class="chip-btn" style="background:var(--brand-soft);color:var(--brand);border-color:transparent;" onclick="openAssetEditorModal()">
+                                + Tambah Aset
+                            </button>
+                        </div>
+                        <div class="asset-list" id="manageAssetList"></div>
+                    </div>
+                </div>
+
+                <!-- Sub-view: Pengaturan Tampilan -->
+                <div id="appearanceView" class="hidden">
+                    <div class="subview-header">
+                        <div style="display:flex;align-items:center;gap:10px;">
+                            <button type="button" class="back-btn" onclick="backToProfilMenu()" title="Kembali">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/>
+                                </svg>
+                            </button>
+                            <div>
+                                <div style="font-size:16px;font-weight:800;">Pengaturan Tampilan</div>
+                                <div style="font-size:11px;color:var(--text-muted);">Kustomisasi identitas, tema &amp; format</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="surface-card">
+                        <div style="font-size:11px;font-weight:800;color:var(--brand);text-transform:uppercase;margin-bottom:10px;">
+                            1. Identitas Aplikasi &amp; Pengguna
+                        </div>
+
+                        <div class="field-group">
+                            <div class="field-label-row"><span>Nama Aplikasi</span></div>
+                            <input type="text" class="text-input" id="inputAppName" maxlength="22" oninput="updateSetting('appName', this.value)">
+                            <div class="preset-chips">
+                                <button type="button" class="chip-btn" onclick="setAppNamePreset('bibit')">TunasCuan</button>
+                                <button type="button" class="chip-btn" onclick="setAppNamePreset('DompetPrima')">DompetPrima</button>
+                                <button type="button" class="chip-btn" onclick="setAppNamePreset('PohonDana')">PohonDana</button>
+                                <button type="button" class="chip-btn" onclick="setAppNamePreset('AsetKu')">AsetKu</button>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <div class="field-label-row"><span>Tagline Aplikasi</span></div>
+                            <input type="text" class="text-input" id="inputTagline" maxlength="38" oninput="updateSetting('tagline', this.value)">
+                        </div>
+
+                        <div class="grid-2">
+                            <div class="field-group" style="margin-bottom:0;">
+                                <div class="field-label-row"><span>Nama Pengguna</span></div>
+                                <input type="text" class="text-input" id="inputUserName" maxlength="22" oninput="updateSetting('userName', this.value)">
+                            </div>
+                            <div class="field-group" style="margin-bottom:0;">
+                                <div class="field-label-row"><span>Avatar Emoji</span></div>
+                                <select class="select-input" id="selectAvatarEmoji" onchange="updateSetting('avatarEmoji', this.value)">
+                                    <option value="😎">&#128526; Santuy</option>
+                                    <option value="👑">&#128081; Sultan</option>
+                                    <option value="🚀">&#128640; Roket</option>
+                                    <option value="🌱">&#127793; Tunas</option>
+                                    <option value="💎">&#128142; Berlian</option>
+                                    <option value="🦊">&#129418; Rubah</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="surface-card">
+                        <div style="font-size:11px;font-weight:800;color:var(--brand);text-transform:uppercase;margin-bottom:10px;">
+                            2. Ikon Logo Aplikasi
+                        </div>
+                        <div class="grid-5" id="logoOptionsGrid"></div>
+                    </div>
+
+                    <div class="surface-card">
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+                            <div style="font-size:11px;font-weight:800;color:var(--brand);text-transform:uppercase;">
+                                3. Warna Tema &amp; Mode Layar
+                            </div>
+                            <button type="button" class="chip-btn" id="darkModeToggleBtn" onclick="toggleDarkMode()">&#9728;&#65039; Light Mode</button>
+                        </div>
+
+                        <div class="grid-3" style="margin-bottom:12px;">
+                            <button type="button" class="option-box" onclick="setAccentColor('#059669')" style="display:flex;align-items:center;justify-content:center;gap:6px;">
+                                <span style="width:12px;height:12px;border-radius:50%;background:#059669;"></span>Emerald
+                            </button>
+                            <button type="button" class="option-box" onclick="setAccentColor('#0284c7')" style="display:flex;align-items:center;justify-content:center;gap:6px;">
+                                <span style="width:12px;height:12px;border-radius:50%;background:#0284c7;"></span>Ocean
+                            </button>
+                            <button type="button" class="option-box" onclick="setAccentColor('#7c3aed')" style="display:flex;align-items:center;justify-content:center;gap:6px;">
+                                <span style="width:12px;height:12px;border-radius:50%;background:#7c3aed;"></span>Royal
+                            </button>
+                            <button type="button" class="option-box" onclick="setAccentColor('#d97706')" style="display:flex;align-items:center;justify-content:center;gap:6px;">
+                                <span style="width:12px;height:12px;border-radius:50%;background:#d97706;"></span>Gold
+                            </button>
+                            <button type="button" class="option-box" onclick="setAccentColor('#e11d48')" style="display:flex;align-items:center;justify-content:center;gap:6px;">
+                                <span style="width:12px;height:12px;border-radius:50%;background:#e11d48;"></span>Crimson
+                            </button>
+                            <button type="button" class="option-box" onclick="setAccentColor('#0d9488')" style="display:flex;align-items:center;justify-content:center;gap:6px;">
+                                <span style="width:12px;height:12px;border-radius:50%;background:#0d9488;"></span>Teal
+                            </button>
+                        </div>
+
+                        <div style="display:flex;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px solid var(--border-color);">
+                            <span style="font-size:12px;font-weight:700;">Warna Kustom Bebas</span>
+                            <div style="display:flex;align-items:center;gap:8px;">
+                                <span id="hexColorLabel" style="font-size:11px;font-family:monospace;color:var(--text-muted);">#059669</span>
+                                <input type="color" id="colorPickerInput" value="#059669" oninput="setAccentColor(this.value)" style="width:34px;height:34px;border:none;border-radius:10px;cursor:pointer;background:transparent;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="surface-card">
+                        <div style="font-size:11px;font-weight:800;color:var(--brand);text-transform:uppercase;margin-bottom:10px;">
+                            4. Gaya Kartu Saldo Utama
+                        </div>
+                        <div class="grid-2" id="cardStyleOptions">
+                            <button type="button" class="option-box" data-val="gradient" onclick="updateSetting('cardStyle', 'gradient')">&#127752; Gradient Modern</button>
+                            <button type="button" class="option-box" data-val="minimal" onclick="updateSetting('cardStyle', 'minimal')">&#129293; Minimalis Clean</button>
+                            <button type="button" class="option-box" data-val="glass" onclick="updateSetting('cardStyle', 'glass')">&#128142; Glassmorphism</button>
+                            <button type="button" class="option-box" data-val="executive" onclick="updateSetting('cardStyle', 'executive')">&#128420; Dark Executive</button>
+                        </div>
+                    </div>
+
+                    <div class="surface-card">
+                        <div style="font-size:11px;font-weight:800;color:var(--brand);text-transform:uppercase;margin-bottom:10px;">
+                            5. Format Mata Uang
+                        </div>
+                        <div class="grid-3" id="currencyOptions">
+                            <button type="button" class="option-box" data-val="IDR_FULL" onclick="updateSetting('currencyMode', 'IDR_FULL')">Rp Penuh</button>
+                            <button type="button" class="option-box" data-val="IDR_SHORT" onclick="updateSetting('currencyMode', 'IDR_SHORT')">Rp Jt/M/T</button>
+                            <button type="button" class="option-box" data-val="USD" onclick="updateSetting('currencyMode', 'USD')">$ USD</button>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+
+        <!-- Bottom Navigation Bar -->
+        <nav class="bottom-nav">
+            <button type="button" class="nav-item active" id="nav-home" onclick="switchTab('home')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/>
+                </svg>
+                <span>Home</span>
+            </button>
+
+            <button type="button" class="nav-item" id="nav-portofolio" onclick="switchTab('portofolio')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6a7.5 7.5 0 107.5 7.5h-7.5V6z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5H21A7.5 7.5 0 0013.5 3v7.5z"/>
+                </svg>
+                <span>Portofolio</span>
+            </button>
+
+            <button type="button" class="nav-item" id="nav-proyeksi" onclick="switchTab('proyeksi')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941"/>
+                </svg>
+                <span>Proyeksi</span>
+            </button>
+
+            <button type="button" class="nav-item" id="nav-profil" onclick="switchTab('profil')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/>
+                </svg>
+                <span>Profil</span>
+            </button>
+        </nav>
+
+        <!-- Modal 1: Rincian Aset Read-Only -->
+        <div class="modal-backdrop" id="assetDetailModal" onclick="if(event.target===this) closeModal('assetDetailModal')">
+            <div class="modal-sheet">
+                <div class="modal-head">
+                    <div style="display:flex;align-items:center;gap:10px;min-width:0;">
+                        <div id="detailEmoji" style="width:40px;height:40px;border-radius:12px;background:var(--brand-soft);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;">&#128200;</div>
+                        <div style="min-width:0;">
+                            <div class="modal-title" id="detailName" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Nama Aset</div>
+                            <div id="detailCategory" style="font-size:11px;color:var(--text-muted);font-weight:700;">Kategori</div>
+                        </div>
+                    </div>
+                    <button type="button" class="icon-btn" onclick="closeModal('assetDetailModal')">&#10005;</button>
+                </div>
+
+                <div style="background:var(--subtle-bg);border:1px solid var(--border-color);border-radius:18px;padding:14px;margin-bottom:14px;">
+                    <div style="display:flex;justify-content:space-between;align-items:flex-end;">
+                        <div>
+                            <span style="font-size:11px;color:var(--text-muted);display:block;">Nilai Investasi Saat Ini</span>
+                            <strong id="detailCurrentVal" style="font-size:20px;font-weight:800;">Rp 0</strong>
+                        </div>
+                        <div style="text-align:right;">
+                            <span style="font-size:11px;color:var(--text-muted);display:block;">Keuntungan</span>
+                            <strong id="detailProfitVal" style="font-size:13px;font-weight:800;" class="text-gain">+Rp 0 (+0.0%)</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="font-size:12px;margin-bottom:16px;">
+                    <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--border-color);">
+                        <span style="color:var(--text-muted);">Modal Awal</span>
+                        <strong id="detailInitialVal">Rp 0</strong>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--border-color);">
+                        <span style="color:var(--text-muted);">NAB / Harga Unit</span>
+                        <strong id="detailNavVal">Rp 1.500</strong>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--border-color);">
+                        <span style="color:var(--text-muted);">Jumlah Unit</span>
+                        <strong id="detailUnitsVal">0,00 Unit</strong>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;padding:9px 0;">
+                        <span style="color:var(--text-muted);">Porsi Alokasi</span>
+                        <strong id="detailAllocVal" style="color:var(--brand);">0.0%</strong>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <button type="button" class="btn-secondary" id="detailSellBtn">Jual / Cairkan</button>
+                    <button type="button" class="btn-primary" id="detailBuyBtn">Beli Lagi</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2: Top Up / Tarik Dana -->
+        <div class="modal-backdrop" id="tradeModal" onclick="if(event.target===this) closeModal('tradeModal')">
+            <div class="modal-sheet">
+                <div class="modal-head">
+                    <div class="modal-title" id="tradeModalTitle">Top Up Investasi</div>
+                    <button type="button" class="icon-btn" onclick="closeModal('tradeModal')">&#10005;</button>
+                </div>
+
+                <form onsubmit="submitTradeForm(event)">
+                    <input type="hidden" id="tradeMode" value="topup">
+                    <div class="field-group">
+                        <div class="field-label-row"><span>Pilih Produk Tujuan</span></div>
+                        <select class="select-input" id="tradeAssetSelect"></select>
+                    </div>
+
+                    <div class="field-group">
+                        <div class="field-label-row"><span>Nominal (Basis Rp)</span></div>
+                        <input type="number" class="text-input" id="tradeAmountInput" min="10000" step="10000" value="1000000" required>
+                        <div class="preset-chips">
+                            <button type="button" class="chip-btn" onclick="document.getElementById('tradeAmountInput').value=500000">500rb</button>
+                            <button type="button" class="chip-btn" onclick="document.getElementById('tradeAmountInput').value=2500000">2,5 Jt</button>
+                            <button type="button" class="chip-btn" onclick="document.getElementById('tradeAmountInput').value=10000000">10 Jt</button>
+                            <button type="button" class="chip-btn" onclick="document.getElementById('tradeAmountInput').value=50000000">50 Jt</button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="tradeSubmitBtn">Konfirmasi Pembelian</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Modal 3: Editor Aset -->
+        <div class="modal-backdrop" id="assetEditorModal" onclick="if(event.target===this) closeModal('assetEditorModal')">
+            <div class="modal-sheet">
+                <div class="modal-head">
+                    <div class="modal-title" id="editorModalTitle">Edit Aset</div>
+                    <button type="button" class="icon-btn" onclick="closeModal('assetEditorModal')">&#10005;</button>
+                </div>
+
+                <form onsubmit="saveAssetEditor(event)">
+                    <input type="hidden" id="editorAssetId">
+
+                    <div class="field-group">
+                        <div class="field-label-row"><span>Nama Aset</span></div>
+                        <input type="text" class="text-input" id="editorAssetName" required placeholder="Contoh: Reksa Dana Pasar Uang">
+                    </div>
+
+                    <div class="field-group">
+                        <div class="field-label-row"><span>Kategori</span></div>
+                        <select class="select-input" id="editorAssetCategory">
+                            <option value="Pasar Uang">Pasar Uang</option>
+                            <option value="Obligasi">Obligasi</option>
+                            <option value="Saham">Saham</option>
+                            <option value="Emas">Emas</option>
+                        </select>
+                    </div>
+
+                    <div class="grid-2" style="margin-bottom:14px;">
+                        <div>
+                            <div class="field-label-row"><span>Modal Awal (Rp)</span></div>
+                            <input type="number" class="text-input" id="editorAssetInitial" min="0" step="1000" required>
+                        </div>
+                        <div>
+                            <div class="field-label-row"><span>Saldo Saat Ini (Rp)</span></div>
+                            <input type="number" class="text-input" id="editorAssetCurrent" min="0" step="1000" required>
+                        </div>
+                    </div>
+
+                    <div style="display:flex;gap:8px;">
+                        <button type="button" class="btn-danger hidden" id="editorDeleteBtn" onclick="deleteEditingAsset()">Hapus</button>
+                        <button type="submit" class="btn-primary" style="flex:1;">Simpan Aset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Modal 4: Riwayat Transaksi -->
+        <div class="modal-backdrop" id="historyModal" onclick="if(event.target===this) closeModal('historyModal')">
+            <div class="modal-sheet">
+                <div class="modal-head">
+                    <div class="modal-title">Riwayat Transaksi</div>
+                    <button type="button" class="icon-btn" onclick="closeModal('historyModal')">&#10005;</button>
+                </div>
+                <div id="historyList" style="display:flex;flex-direction:column;gap:8px;"></div>
+            </div>
+        </div>
+
+        <!-- Modal 5: Konfirmasi Reset -->
+        <div class="modal-backdrop" id="resetModal" onclick="if(event.target===this) closeModal('resetModal')">
+            <div class="modal-sheet" style="text-align:center;">
+                <div style="font-size:32px;margin-bottom:8px;">&#128260;</div>
+                <div class="modal-title" style="margin-bottom:6px;">Reset ke Pengaturan Awal?</div>
+                <p style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">
+                    Seluruh data saldo, aset kustom, PIN, dan preferensi tema akan dikembalikan ke awal.
+                </p>
+                <div class="grid-2">
+                    <button type="button" class="btn-secondary" onclick="closeModal('resetModal')">Batal</button>
+                    <button type="button" class="btn-primary" style="background:#e11d48;" onclick="confirmResetAll()">Ya, Reset</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const STORAGE_KEY = 'bibit_stable_app_v1';
+        const PIN_STORAGE_KEY = 'bibit_stable_pin_v1';
+
+        /* Safe localStorage wrapper */
+        const SafeStorage = {
+            get(key) {
+                try {
+                    return window.localStorage.getItem(key);
+                } catch (err) {
+                    return null;
+                }
+            },
+            set(key, value) {
+                try {
+                    window.localStorage.setItem(key, value);
+                    return true;
+                } catch (err) {
+                    return false;
+                }
+            },
+            remove(key) {
+                try {
+                    window.localStorage.removeItem(key);
+                    return true;
+                } catch (err) {
+                    return false;
+                }
+            }
+        };
+
+        const LOGO_ICONS = {
+            bibit: {
+                label: 'bibit',
+                svg: '<img src="data:image/png;base64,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" alt="bibit" style="width:100%;height:100%;object-fit:contain;border-radius:inherit;background:#ffffff;padding:3px;" />'
+            },
+            leaf: {
+                label: 'Tunas',
+                svg: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 7.5c0-2.485-2.015-4.5-4.5-4.5S6.75 5.015 6.75 7.5c0 2.485 2.015 4.5 4.5 4.5h4.5V7.5zM12 12.75h3.75a4.5 4.5 0 004.5-4.5V7.5H16.5"/></svg>'
+            },
+            rocket: {
+                label: 'Roket',
+                svg: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg>'
+            },
+            diamond: {
+                label: 'Berlian',
+                svg: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 3h12l4 6-10 12L2 9l4-6z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2 9h20M12 21L8 9l4-6 4 6-4 12z"/></svg>'
+            },
+            coin: {
+                label: 'Koin',
+                svg: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 7v10m3-7.5c0-1.1-1.34-2-3-2s-3 .9-3 2 1.34 2 3 2 3 .9 3 2-1.34 2-3 2-3-.9-3-2"/></svg>'
+            },
+            chart: {
+                label: 'Grafik',
+                svg: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg>'
+            }
+        };
+
+        const CATEGORY_STYLE = {
+            'Pasar Uang': { emoji: '\uD83D\uDCB5', color: '#10b981', bg: 'rgba(16, 185, 129, 0.14)', text: '#059669' },
+            'Obligasi':   { emoji: '\uD83C\uDFDB\uFE0F', color: '#0ea5e9', bg: 'rgba(14, 165, 233, 0.14)', text: '#0284c7' },
+            'Saham':      { emoji: '\uD83D\uDCC8', color: '#8b5cf6', bg: 'rgba(139, 92, 246, 0.14)', text: '#7c3aed' },
+            'Emas':       { emoji: '\uD83E\uDE99', color: '#f59e0b', bg: 'rgba(245, 158, 11, 0.14)', text: '#d97706' }
+        };
+
+        const DEFAULT_DATA = {
+            appName: 'bibit',
+            tagline: 'Investasi Cerdas & Terencana',
+            userName: 'Investor Santuy',
+            avatarEmoji: '\uD83D\uDE0E',
+            logoKey: 'bibit',
+            accentColor: '#059669',
+            darkMode: false,
+            cardStyle: 'gradient',
+            currencyMode: 'IDR_FULL',
+            maskBalance: false,
+            assets: [
+                { id: 'a1', name: 'Tunas Pasar Uang Likuid', category: 'Pasar Uang', initial: 10000000, current: 10580000, nav: 1520 },
+                { id: 'a2', name: 'Tunas Obligasi Negara', category: 'Obligasi', initial: 15000000, current: 16240000, nav: 2180 },
+                { id: 'a3', name: 'Tunas Indeks Saham', category: 'Saham', initial: 12000000, current: 13860000, nav: 3450 },
+                { id: 'a4', name: 'Tabungan Emas Digital', category: 'Emas', initial: 8000000, current: 9120000, nav: 1410000 }
+            ],
+            history: [
+                { id: 'h1', type: 'topup', title: 'Pembelian Tunas Indeks Saham', amount: 12000000, date: '02 Des 2026, 10:15' },
+                { id: 'h2', type: 'topup', title: 'Pembelian Tunas Obligasi Negara', amount: 15000000, date: '25 Nov 2026, 14:40' },
+                { id: 'h3', type: 'topup', title: 'Pembelian Tabungan Emas Digital', amount: 8000000, date: '18 Nov 2026, 09:20' }
+            ]
+        };
+
+        let appState = JSON.parse(JSON.stringify(DEFAULT_DATA));
+        let toastTimerId = null;
+        let pinUnlockTimerId = null;
+
+        /* PIN 6 Digit State (isolated namespace) */
+        const PinGate = {
+            digits: '',
+            pendingPin: '',
+            stage: 'unlock', // 'create' | 'confirm' | 'unlock'
+            isUnlocking: false
+        };
+
+        function readStoredPin() {
+            const raw = SafeStorage.get(PIN_STORAGE_KEY);
+            return raw && /^\d{6}$/.test(raw) ? raw : null;
+        }
+
+        function setPinMessage(titleText, subtitleText, errorText) {
+            const titleEl = document.getElementById('pinScreenTitle');
+            const subEl = document.getElementById('pinScreenSubtitle');
+            const errEl = document.getElementById('pinErrorText');
+            if (titleEl && typeof titleText === 'string') titleEl.textContent = titleText;
+            if (subEl && typeof subtitleText === 'string') subEl.textContent = subtitleText;
+            if (errEl && typeof errorText === 'string') errEl.textContent = errorText;
+        }
+
+        function syncPinDots() {
+            try {
+                const dots = document.querySelectorAll('#pinDotsRow .pin-dot');
+                const count = PinGate.digits.length;
+                for (let i = 0; i < dots.length; i++) {
+                    dots[i].classList.toggle('filled', i < count);
+                }
+            } catch (err) {
+                // Ignore dot sync errors safely
+            }
+        }
+
+        function initPinGate(requestedStage) {
+            try {
+                if (pinUnlockTimerId) {
+                    clearTimeout(pinUnlockTimerId);
+                    pinUnlockTimerId = null;
+                }
+                PinGate.digits = '';
+                PinGate.pendingPin = '';
+                PinGate.isUnlocking = false;
+
+                const saved = readStoredPin();
+                if (requestedStage === 'create' || !saved) {
+                    PinGate.stage = 'create';
+                } else {
+                    PinGate.stage = 'unlock';
+                }
+
+                const brandName = (appState && appState.appName ? String(appState.appName) : 'bibit').trim() || 'bibit';
+                const logoObj = (LOGO_ICONS[appState && appState.logoKey] || LOGO_ICONS.bibit);
+                const badgeEl = document.getElementById('pinBrandBadge');
+                if (badgeEl) badgeEl.innerHTML = logoObj.svg;
+
+                if (PinGate.stage === 'create') {
+                    setPinMessage(
+                        `Buat PIN ${brandName}`,
+                        'Buat 6 digit angka PIN untuk mengunci aplikasi',
+                        ''
+                    );
+                } else {
+                    setPinMessage(
+                        `Masuk ke ${brandName}`,
+                        'Masukkan 6 digit PIN Anda untuk melanjutkan',
+                        ''
+                    );
+                }
+
+                syncPinDots();
+
+                const overlay = document.getElementById('pinLockScreen');
+                if (overlay) {
+                    overlay.classList.remove('hidden');
+                }
+            } catch (err) {
+                console.warn('PIN gate init fallback:', err);
+            }
+        }
+
+        function hidePinGateSafely() {
+            try {
+                PinGate.digits = '';
+                PinGate.pendingPin = '';
+                PinGate.isUnlocking = false;
+                syncPinDots();
+                setPinMessage('', '', '');
+
+                const overlay = document.getElementById('pinLockScreen');
+                if (overlay) {
+                    overlay.classList.add('hidden');
+                }
+
+                safeRenderAll();
+            } catch (err) {
+                console.warn('Unlock view error recovered:', err);
+                const overlay = document.getElementById('pinLockScreen');
+                if (overlay) overlay.classList.add('hidden');
+            }
+        }
+
+        function pressPinDigit(digit) {
+            if (PinGate.isUnlocking) return;
+            if (!/^\d$/.test(String(digit))) return;
+            if (PinGate.digits.length >= 6) return;
+
+            setPinMessage(null, null, '');
+            PinGate.digits += String(digit);
+            syncPinDots();
+
+            if (PinGate.digits.length === 6) {
+                PinGate.isUnlocking = true;
+                pinUnlockTimerId = setTimeout(function () {
+                    pinUnlockTimerId = null;
+                    processCompletedPin();
+                }, 100);
+            }
+        }
+
+        function backspacePinDigit() {
+            if (PinGate.isUnlocking) return;
+            setPinMessage(null, null, '');
+            if (PinGate.digits.length > 0) {
+                PinGate.digits = PinGate.digits.slice(0, -1);
+                syncPinDots();
+            }
+        }
+
+        function clearPinInput() {
+            if (PinGate.isUnlocking) return;
+            setPinMessage(null, null, '');
+            PinGate.digits = '';
+            syncPinDots();
+        }
+
+        function processCompletedPin() {
+            const entered = PinGate.digits;
+            if (!/^\d{6}$/.test(entered)) {
+                PinGate.digits = '';
+                PinGate.isUnlocking = false;
+                syncPinDots();
+                return;
+            }
+
+            if (PinGate.stage === 'create') {
+                PinGate.pendingPin = entered;
+                PinGate.digits = '';
+                PinGate.stage = 'confirm';
+                PinGate.isUnlocking = false;
+                setPinMessage(
+                    'Konfirmasi PIN 6 Digit',
+                    'Masukkan kembali 6 digit PIN yang sama',
+                    ''
+                );
+                syncPinDots();
+                return;
+            }
+
+            if (PinGate.stage === 'confirm') {
+                if (entered === PinGate.pendingPin) {
+                    SafeStorage.set(PIN_STORAGE_KEY, entered);
+                    PinGate.stage = 'unlock';
+                    hidePinGateSafely();
+                    showToast('PIN 6 digit berhasil disimpan');
+                } else {
+                    PinGate.pendingPin = '';
+                    PinGate.digits = '';
+                    PinGate.stage = 'create';
+                    PinGate.isUnlocking = false;
+                    setPinMessage(
+                        'Buat PIN 6 Digit',
+                        'Buat 6 digit angka PIN untuk mengunci aplikasi',
+                        'PIN tidak cocok. Silakan ulangi dari awal.'
+                    );
+                    syncPinDots();
+                }
+                return;
+            }
+
+            const savedPin = readStoredPin();
+            if (!savedPin) {
+                SafeStorage.set(PIN_STORAGE_KEY, entered);
+                hidePinGateSafely();
+                return;
+            }
+
+            if (entered === savedPin) {
+                hidePinGateSafely();
+            } else {
+                PinGate.digits = '';
+                PinGate.isUnlocking = false;
+                syncPinDots();
+                setPinMessage(null, null, 'PIN 6 digit salah. Silakan coba lagi.');
+            }
+        }
+
+        function lockAppNow() {
+            initPinGate('unlock');
+        }
+
+        function startChangePinFlow() {
+            initPinGate('create');
+        }
+
+        function resetSavedPinFlow() {
+            SafeStorage.remove(PIN_STORAGE_KEY);
+            initPinGate('create');
+            showToast('PIN direset, silakan buat PIN baru');
+        }
+
+        /* Main App Data & Safe Render */
+        function loadAppData() {
+            try {
+                const raw = SafeStorage.get(STORAGE_KEY);
+                if (!raw) {
+                    appState = JSON.parse(JSON.stringify(DEFAULT_DATA));
+                    return;
+                }
+                const parsed = JSON.parse(raw);
+                if (!parsed || typeof parsed !== 'object') {
+                    appState = JSON.parse(JSON.stringify(DEFAULT_DATA));
+                    return;
+                }
+                appState = Object.assign({}, JSON.parse(JSON.stringify(DEFAULT_DATA)), parsed);
+                if (!Array.isArray(appState.assets)) {
+                    appState.assets = JSON.parse(JSON.stringify(DEFAULT_DATA.assets));
+                }
+                if (!Array.isArray(appState.history)) {
+                    appState.history = JSON.parse(JSON.stringify(DEFAULT_DATA.history));
+                }
+            } catch (err) {
+                console.warn('Data load fallback:', err);
+                appState = JSON.parse(JSON.stringify(DEFAULT_DATA));
+            }
+        }
+
+        function saveAppData() {
+            SafeStorage.set(STORAGE_KEY, JSON.stringify(appState));
+        }
+
+        function formatCurrency(val, forceShort) {
+            const num = Number(val);
+            const safeNum = Number.isFinite(num) ? num : 0;
+            const mode = appState.currencyMode || 'IDR_FULL';
+
+            if (mode === 'USD') {
+                const usd = safeNum / 15500;
+                return '$' + usd.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            }
+
+            if (mode === 'IDR_SHORT' || forceShort) {
+                const abs = Math.abs(safeNum);
+                const sign = safeNum < 0 ? '-' : '';
+                if (abs >= 1e12) return sign + 'Rp ' + (abs / 1e12).toFixed(2).replace('.', ',') + ' T';
+                if (abs >= 1e9) return sign + 'Rp ' + (abs / 1e9).toFixed(2).replace('.', ',') + ' M';
+                if (abs >= 1e6) return sign + 'Rp ' + (abs / 1e6).toFixed(1).replace('.', ',') + ' Jt';
+                if (abs >= 1e3) return sign + 'Rp ' + Math.round(abs / 1e3) + ' rb';
+            }
+
+            return 'Rp ' + Math.round(safeNum).toLocaleString('id-ID');
+        }
+
+        function showToast(msg) {
+            try {
+                const pill = document.getElementById('toastPill');
+                const txt = document.getElementById('toastText');
+                if (!pill || !txt) return;
+                txt.textContent = String(msg || '');
+                pill.classList.add('show');
+                if (toastTimerId) clearTimeout(toastTimerId);
+                toastTimerId = setTimeout(function () {
+                    pill.classList.remove('show');
+                }, 2200);
+            } catch (err) {
+                // Ignore toast error
+            }
+        }
+
+        function darkenHex(hex, amount) {
+            const step = Number.isFinite(amount) ? amount : 26;
+            let clean = String(hex || '#059669').replace('#', '').trim();
+            if (clean.length === 3) clean = clean.split('').map(function (c) { return c + c; }).join('');
+            const num = parseInt(clean, 16);
+            if (isNaN(num)) return '#047857';
+            const r = Math.max(0, ((num >> 16) & 255) - step);
+            const g = Math.max(0, ((num >> 8) & 255) - step);
+            const b = Math.max(0, (num & 255) - step);
+            return '#' + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1);
+        }
+
+        function hexToRgba(hex, alpha) {
+            const a = Number.isFinite(alpha) ? alpha : 0.14;
+            let clean = String(hex || '#059669').replace('#', '').trim();
+            if (clean.length === 3) clean = clean.split('').map(function (c) { return c + c; }).join('');
+            const num = parseInt(clean, 16);
+            if (isNaN(num)) return 'rgba(5, 150, 105, ' + a + ')';
+            return 'rgba(' + ((num >> 16) & 255) + ', ' + ((num >> 8) & 255) + ', ' + (num & 255) + ', ' + a + ')';
+        }
+
+        function setTextSafe(id, value) {
+            const el = document.getElementById(id);
+            if (el) el.textContent = value;
+        }
+
+        function applyThemeAndBranding() {
+            const root = document.documentElement;
+            const color = appState.accentColor || '#059669';
+            root.style.setProperty('--brand', color);
+            root.style.setProperty('--brand-dark', darkenHex(color, 26));
+            root.style.setProperty('--brand-soft', hexToRgba(color, 0.14));
+
+            document.body.classList.toggle('dark-theme', Boolean(appState.darkMode));
+
+            const appName = String(appState.appName || 'bibit').trim() || 'bibit';
+            const tagline = String(appState.tagline || 'Investasi Cerdas & Terencana').trim();
+            const userName = String(appState.userName || 'Investor Santuy').trim() || 'Investor Santuy';
+            const emoji = appState.avatarEmoji || '\uD83D\uDE0E';
+            const logoObj = LOGO_ICONS[appState.logoKey] || LOGO_ICONS.bibit;
+
+            document.title = appName + ' \u2014 ' + tagline;
+            setTextSafe('headerAppName', appName);
+            setTextSafe('headerTagline', tagline);
+
+            const logoBox = document.getElementById('headerLogoContainer');
+            if (logoBox) logoBox.innerHTML = logoObj.svg;
+
+            const pinBadge = document.getElementById('pinBrandBadge');
+            if (pinBadge) pinBadge.innerHTML = logoObj.svg;
+
+            setTextSafe('headerAvatarBtn', emoji);
+            setTextSafe('homeUserName', userName);
+            setTextSafe('profilAvatarLarge', emoji);
+            setTextSafe('profilNameText', userName);
+            setTextSafe('profilSubText', appName + ' \u2022 ' + tagline);
+
+            const heroCard = document.getElementById('heroBalanceCard');
+            if (heroCard) {
+                heroCard.className = 'balance-card style-' + (appState.cardStyle || 'gradient');
+            }
+
+            const inputAppName = document.getElementById('inputAppName');
+            if (inputAppName && document.activeElement !== inputAppName) inputAppName.value = appName;
+
+            const inputTagline = document.getElementById('inputTagline');
+            if (inputTagline && document.activeElement !== inputTagline) inputTagline.value = tagline;
+
+            const inputUserName = document.getElementById('inputUserName');
+            if (inputUserName && document.activeElement !== inputUserName) inputUserName.value = userName;
+
+            const selectAvatarEmoji = document.getElementById('selectAvatarEmoji');
+            if (selectAvatarEmoji) selectAvatarEmoji.value = emoji;
+
+            const colorPicker = document.getElementById('colorPickerInput');
+            if (colorPicker) colorPicker.value = color;
+
+            setTextSafe('hexColorLabel', color.toUpperCase());
+            setTextSafe('darkModeToggleBtn', appState.darkMode ? '\uD83C\uDF19 Dark Mode' : '\u2600\uFE0F Light Mode');
+
+            document.querySelectorAll('#cardStyleOptions .option-box').forEach(function (btn) {
+                btn.classList.toggle('selected', btn.dataset.val === appState.cardStyle);
+            });
+            document.querySelectorAll('#currencyOptions .option-box').forEach(function (btn) {
+                btn.classList.toggle('selected', btn.dataset.val === appState.currencyMode);
+            });
+
+            renderLogoPicker();
+        }
+
+        function renderLogoPicker() {
+            const grid = document.getElementById('logoOptionsGrid');
+            if (!grid) return;
+            grid.innerHTML = '';
+            Object.keys(LOGO_ICONS).forEach(function (key) {
+                const item = LOGO_ICONS[key];
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'option-box' + (appState.logoKey === key ? ' selected' : '');
+                btn.style.display = 'flex';
+                btn.style.flexDirection = 'column';
+                btn.style.alignItems = 'center';
+                btn.style.gap = '4px';
+                btn.innerHTML = item.svg + '<span>' + item.label + '</span>';
+                btn.onclick = function () { updateSetting('logoKey', key); };
+                grid.appendChild(btn);
+            });
+        }
+
+        function renderPortfolio() {
+            const assets = Array.isArray(appState.assets) ? appState.assets : [];
+            const totalCurrent = assets.reduce(function (sum, a) { return sum + (Number(a && a.current) || 0); }, 0);
+            const totalInitial = assets.reduce(function (sum, a) { return sum + (Number(a && a.initial) || 0); }, 0);
+            const profit = totalCurrent - totalInitial;
+            const pct = totalInitial > 0 ? (profit / totalInitial) * 100 : 0;
+            const isGain = profit >= 0;
+
+            const masked = Boolean(appState.maskBalance);
+            const eyeOpen = document.getElementById('iconEyeOpen');
+            const eyeClosed = document.getElementById('iconEyeClosed');
+            if (eyeOpen) eyeOpen.classList.toggle('hidden', masked);
+            if (eyeClosed) eyeClosed.classList.toggle('hidden', !masked);
+
+            setTextSafe('homeTotalBalance', masked ? 'Rp \u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022' : formatCurrency(totalCurrent));
+            setTextSafe('homeTotalProfit', masked ? '\u2022\u2022\u2022\u2022\u2022\u2022' : (isGain ? '+' : '') + formatCurrency(profit));
+            setTextSafe('homeReturnBadge', (isGain ? '\u25B2 ' : '\u25BC ') + Math.abs(pct).toFixed(2) + '%');
+
+            const customTotalInput = document.getElementById('customTotalInput');
+            if (customTotalInput && document.activeElement !== customTotalInput) {
+                customTotalInput.value = Math.round(totalCurrent);
+            }
+
+            renderAssetCards('homeAssetList', assets, false);
+            renderAssetCards('portfolioAssetList', assets, false);
+            renderAssetCards('manageAssetList', assets, true);
+            renderDonutChart(assets, totalCurrent);
+        }
+
+        function renderAssetCards(containerId, assets, isManageMode) {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+            container.innerHTML = '';
+
+            if (!assets.length) {
+                container.innerHTML = '<div class="surface-card" style="text-align:center;font-size:12px;color:var(--text-muted);">Belum ada aset. Tambahkan di menu Kelola Saldo &amp; Portofolio.</div>';
+                return;
+            }
+
+            assets.forEach(function (asset) {
+                if (!asset) return;
+                const meta = CATEGORY_STYLE[asset.category] || CATEGORY_STYLE['Pasar Uang'];
+                const cur = Number(asset.current) || 0;
+                const ini = Number(asset.initial) || 0;
+                const prof = cur - ini;
+                const pct = ini > 0 ? (prof / ini) * 100 : 0;
+                const isGain = prof >= 0;
+                const masked = !isManageMode && Boolean(appState.maskBalance);
+
+                const card = document.createElement('div');
+                card.className = 'asset-card';
+                card.onclick = function () {
+                    if (isManageMode) openAssetEditorModal(asset.id);
+                    else openAssetDetail(asset.id);
+                };
+
+                const profitFormatted = masked
+                    ? '\u2022\u2022\u2022\u2022'
+                    : (isGain ? '+' : '') + formatCurrency(prof, true) + ' (' + (isGain ? '+' : '') + pct.toFixed(1) + '%)';
+
+                card.innerHTML =
+                    '<div class="asset-top">' +
+                        '<div class="asset-info-left">' +
+                            '<div class="asset-emoji-box" style="background:' + meta.bg + ';">' + meta.emoji + '</div>' +
+                            '<div style="min-width:0;">' +
+                                '<div class="asset-name">' + escapeHtml(asset.name) + '</div>' +
+                                '<span class="asset-cat-badge" style="background:' + meta.bg + ';color:' + meta.text + ';">' + escapeHtml(asset.category) + '</span>' +
+                            '</div>' +
+                        '</div>' +
+                        (isManageMode
+                            ? '<span class="chip-btn" style="color:var(--brand);">Edit</span>'
+                            : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>') +
+                    '</div>' +
+                    '<div class="asset-bottom">' +
+                        '<div>' +
+                            '<span class="asset-val-label">Nilai Saat Ini</span>' +
+                            '<span class="asset-val-num">' + (masked ? '\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022' : formatCurrency(cur)) + '</span>' +
+                        '</div>' +
+                        '<div style="text-align:right;">' +
+                            '<span class="asset-val-label">Keuntungan</span>' +
+                            '<span class="asset-profit-num ' + (isGain ? 'text-gain' : 'text-loss') + '">' + profitFormatted + '</span>' +
+                        '</div>' +
+                    '</div>';
+                container.appendChild(card);
+            });
+        }
+
+        function renderDonutChart(assets, totalCurrent) {
+            const svg = document.getElementById('donutSvg');
+            const legend = document.getElementById('portfolioLegendList');
+            const countEl = document.getElementById('donutAssetCount');
+            if (!svg || !legend) return;
+
+            if (countEl) countEl.textContent = assets.length + ' Produk';
+            svg.innerHTML = '';
+            legend.innerHTML = '';
+
+            const catSums = {};
+            assets.forEach(function (a) {
+                const c = (a && a.category) || 'Pasar Uang';
+                catSums[c] = (catSums[c] || 0) + (Number(a && a.current) || 0);
+            });
+
+            const entries = Object.keys(catSums)
+                .map(function (k) { return [k, catSums[k]]; })
+                .filter(function (pair) { return pair[1] > 0; });
+
+            const cx = 90, cy = 90, r = 64;
+            const circumference = 2 * Math.PI * r;
+
+            if (!entries.length || totalCurrent <= 0) {
+                svg.innerHTML = '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="var(--border-color)" stroke-width="22"/>';
+                return;
+            }
+
+            let offset = 0;
+            entries.forEach(function (pair) {
+                const cat = pair[0];
+                const val = pair[1];
+                const meta = CATEGORY_STYLE[cat] || CATEGORY_STYLE['Pasar Uang'];
+                const ratio = val / totalCurrent;
+                const dash = ratio * circumference;
+
+                const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+                circle.setAttribute('cx', cx);
+                circle.setAttribute('cy', cy);
+                circle.setAttribute('r', r);
+                circle.setAttribute('fill', 'none');
+                circle.setAttribute('stroke', meta.color);
+                circle.setAttribute('stroke-width', '22');
+                circle.setAttribute('stroke-dasharray', Math.max(0, dash - 2) + ' ' + circumference);
+                circle.setAttribute('stroke-dashoffset', -offset);
+                svg.appendChild(circle);
+
+                offset += dash;
+
+                const row = document.createElement('div');
+                row.className = 'legend-row';
+                row.innerHTML =
+                    '<div class="legend-left">' +
+                        '<span class="legend-dot" style="background:' + meta.color + ';"></span>' +
+                        '<span>' + escapeHtml(cat) + '</span>' +
+                    '</div>' +
+                    '<div style="text-align:right;">' +
+                        '<strong>' + (ratio * 100).toFixed(1) + '%</strong>' +
+                        '<span style="color:var(--text-muted);margin-left:6px;">' + formatCurrency(val, true) + '</span>' +
+                    '</div>';
+                legend.appendChild(row);
+            });
+        }
+
+        function syncProjInitial() {
+            const assets = Array.isArray(appState.assets) ? appState.assets : [];
+            const totalCurrent = assets.reduce(function (sum, a) { return sum + (Number(a && a.current) || 0); }, 0);
+            const inp = document.getElementById('projInitialInput');
+            if (inp) inp.value = Math.round(totalCurrent);
+            calculateProjection();
+            showToast('Modal awal disinkronkan');
+        }
+
+        function calculateProjection() {
+            const initEl = document.getElementById('projInitialInput');
+            const monEl = document.getElementById('projMonthlySlider');
+            const yrEl = document.getElementById('projYearsSlider');
+            const rtEl = document.getElementById('projRateSlider');
+
+            const initial = Math.max(0, Number(initEl && initEl.value) || 0);
+            const monthly = Math.max(0, Number(monEl && monEl.value) || 0);
+            const years = Math.max(1, Number(yrEl && yrEl.value) || 10);
+            const rate = Math.max(0, Number(rtEl && rtEl.value) || 10);
+
+            setTextSafe('projMonthlyText', formatCurrency(monthly));
+            setTextSafe('projYearsText', years + ' Tahun');
+            setTextSafe('projYearsLabel', years + ' Tahun');
+            setTextSafe('projRateText', rate.toFixed(1) + '%');
+
+            const monthlyRate = (rate / 100) / 12;
+            let balance = initial;
+            let principal = initial;
+            const points = [{ year: 0, total: balance, principal: principal }];
+
+            for (let y = 1; y <= years; y++) {
+                for (let m = 1; m <= 12; m++) {
+                    balance = (balance + monthly) * (1 + monthlyRate);
+                    principal += monthly;
+                }
+                points.push({ year: y, total: balance, principal: principal });
+            }
+
+            const gain = balance - principal;
+            setTextSafe('projFinalValue', formatCurrency(balance));
+            setTextSafe('projPrincipalValue', formatCurrency(principal, true));
+            setTextSafe('projGainValue', '+' + formatCurrency(gain, true));
+
+            renderProjectionSvg(points);
+        }
+
+        function renderProjectionSvg(points) {
+            const svg = document.getElementById('projectionBarSvg');
+            if (!svg || !points.length) return;
+            svg.innerHTML = '';
+
+            const maxBars = 10;
+            const step = Math.max(1, Math.ceil((points.length - 1) / maxBars));
+            const sampled = [];
+            for (let i = 1; i < points.length; i += step) {
+                sampled.push(points[i]);
+            }
+            const lastPt = points[points.length - 1];
+            if (!sampled.length || sampled[sampled.length - 1].year !== lastPt.year) {
+                sampled.push(lastPt);
+            }
+
+            const W = 340, H = 130;
+            const maxVal = Math.max.apply(null, sampled.map(function (p) { return p.total; }).concat([1]));
+            const slotW = W / sampled.length;
+            const barW = Math.min(22, slotW * 0.56);
+
+            sampled.forEach(function (pt, idx) {
+                const x = idx * slotW + (slotW - barW) / 2;
+                const totalH = (pt.total / maxVal) * (H - 12);
+                const prinH = (pt.principal / maxVal) * (H - 12);
+
+                const rectTotal = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+                rectTotal.setAttribute('x', x);
+                rectTotal.setAttribute('y', H - totalH);
+                rectTotal.setAttribute('width', barW);
+                rectTotal.setAttribute('height', Math.max(2, totalH));
+                rectTotal.setAttribute('rx', '4');
+                rectTotal.setAttribute('fill', 'var(--brand)');
+                svg.appendChild(rectTotal);
+
+                const rectPrin = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+                rectPrin.setAttribute('x', x);
+                rectPrin.setAttribute('y', H - prinH);
+                rectPrin.setAttribute('width', barW);
+                rectPrin.setAttribute('height', Math.max(2, prinH));
+                rectPrin.setAttribute('rx', '4');
+                rectPrin.setAttribute('fill', '#94a3b8');
+                svg.appendChild(rectPrin);
+
+                const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+                label.setAttribute('x', x + barW / 2);
+                label.setAttribute('y', 146);
+                label.setAttribute('text-anchor', 'middle');
+                label.setAttribute('font-size', '9');
+                label.setAttribute('font-weight', '700');
+                label.setAttribute('fill', 'var(--text-muted)');
+                label.textContent = 'Th' + pt.year;
+                svg.appendChild(label);
+            });
+        }
+
+        function openAssetDetail(assetId) {
+            const asset = appState.assets.find(function (a) { return a && a.id === assetId; });
+            if (!asset) return;
+
+            const meta = CATEGORY_STYLE[asset.category] || CATEGORY_STYLE['Pasar Uang'];
+            const totalCurrent = appState.assets.reduce(function (sum, a) { return sum + (Number(a && a.current) || 0); }, 0);
+            const cur = Number(asset.current) || 0;
+            const ini = Number(asset.initial) || 0;
+            const prof = cur - ini;
+            const pct = ini > 0 ? (prof / ini) * 100 : 0;
+            const alloc = totalCurrent > 0 ? (cur / totalCurrent) * 100 : 0;
+            const nav = Number(asset.nav) || 1500;
+            const units = nav > 0 ? cur / nav : 0;
+            const isGain = prof >= 0;
+
+            const emojiEl = document.getElementById('detailEmoji');
+            if (emojiEl) {
+                emojiEl.textContent = meta.emoji;
+                emojiEl.style.background = meta.bg;
+            }
+            setTextSafe('detailName', asset.name);
+            setTextSafe('detailCategory', asset.category);
+            setTextSafe('detailCurrentVal', formatCurrency(cur));
+
+            const profEl = document.getElementById('detailProfitVal');
+            if (profEl) {
+                profEl.textContent = (isGain ? '+' : '') + formatCurrency(prof) + ' (' + (isGain ? '+' : '') + pct.toFixed(2) + '%)';
+                profEl.className = isGain ? 'text-gain' : 'text-loss';
+            }
+
+            setTextSafe('detailInitialVal', formatCurrency(ini));
+            setTextSafe('detailNavVal', 'Rp ' + Math.round(nav).toLocaleString('id-ID'));
+            setTextSafe('detailUnitsVal', units.toLocaleString('id-ID', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' Unit');
+            setTextSafe('detailAllocVal', alloc.toFixed(1) + '%');
+
+            const buyBtn = document.getElementById('detailBuyBtn');
+            const sellBtn = document.getElementById('detailSellBtn');
+            if (buyBtn) {
+                buyBtn.onclick = function () {
+                    closeModal('assetDetailModal');
+                    openTradeModal('topup', asset.id);
+                };
+            }
+            if (sellBtn) {
+                sellBtn.onclick = function () {
+                    closeModal('assetDetailModal');
+                    openTradeModal('withdraw', asset.id);
+                };
+            }
+
+            openModal('assetDetailModal');
+        }
+
+        function openTradeModal(mode, selectedId) {
+            if (!appState.assets.length) {
+                showToast('Tambahkan aset di Pengaturan terlebih dahulu');
+                return;
+            }
+            const modeInput = document.getElementById('tradeMode');
+            if (modeInput) modeInput.value = mode;
+
+            setTextSafe('tradeModalTitle', mode === 'topup' ? 'Top Up Investasi' : 'Tarik / Cairkan Dana');
+            setTextSafe('tradeSubmitBtn', mode === 'topup' ? 'Konfirmasi Pembelian' : 'Konfirmasi Penarikan');
+
+            const select = document.getElementById('tradeAssetSelect');
+            if (select) {
+                select.innerHTML = '';
+                appState.assets.forEach(function (a) {
+                    const opt = document.createElement('option');
+                    opt.value = a.id;
+                    opt.textContent = a.name + ' (' + formatCurrency(a.current, true) + ')';
+                    if (selectedId && a.id === selectedId) opt.selected = true;
+                    select.appendChild(opt);
+                });
+            }
+
+            openModal('tradeModal');
+        }
+
+        function submitTradeForm(e) {
+            e.preventDefault();
+            const modeEl = document.getElementById('tradeMode');
+            const selEl = document.getElementById('tradeAssetSelect');
+            const amtEl = document.getElementById('tradeAmountInput');
+
+            const mode = modeEl ? modeEl.value : 'topup';
+            const id = selEl ? selEl.value : '';
+            const amount = Math.max(0, Number(amtEl && amtEl.value) || 0);
+            const asset = appState.assets.find(function (a) { return a && a.id === id; });
+            if (!asset || amount <= 0) return;
+
+            if (mode === 'topup') {
+                asset.current = (Number(asset.current) || 0) + amount;
+                asset.initial = (Number(asset.initial) || 0) + amount;
+                addHistory('topup', 'Pembelian ' + asset.name, amount);
+                showToast('Pembelian ' + formatCurrency(amount, true) + ' berhasil');
+            } else {
+                const actual = Math.min(Number(asset.current) || 0, amount);
+                asset.current = Math.max(0, (Number(asset.current) || 0) - actual);
+                asset.initial = Math.max(0, (Number(asset.initial) || 0) - actual);
+                addHistory('withdraw', 'Pencairan ' + asset.name, actual);
+                showToast('Pencairan ' + formatCurrency(actual, true) + ' berhasil');
+            }
+
+            saveAppData();
+            renderPortfolio();
+            closeModal('tradeModal');
+        }
+
+        function quickScaleBalance(targetTotal) {
+            const inp = document.getElementById('customTotalInput');
+            if (inp) inp.value = targetTotal;
+            applyCustomTotalBalance();
+        }
+
+        function applyCustomTotalBalance() {
+            const inp = document.getElementById('customTotalInput');
+            const newTotal = Math.max(0, Number(inp && inp.value) || 0);
+
+            if (!appState.assets.length) {
+                appState.assets.push({
+                    id: 'a-' + Date.now(),
+                    name: 'Tunas Portofolio Utama',
+                    category: 'Pasar Uang',
+                    initial: Math.round(newTotal * 0.9),
+                    current: newTotal,
+                    nav: 1500
+                });
+            } else {
+                const oldTotal = appState.assets.reduce(function (sum, a) { return sum + (Number(a && a.current) || 0); }, 0);
+                if (oldTotal > 0) {
+                    const ratio = newTotal / oldTotal;
+                    appState.assets.forEach(function (a) {
+                        a.current = Math.round((Number(a.current) || 0) * ratio);
+                        a.initial = Math.round((Number(a.initial) || 0) * ratio);
+                    });
+                } else {
+                    const share = Math.round(newTotal / appState.assets.length);
+                    appState.assets.forEach(function (a) {
+                        a.current = share;
+                        a.initial = Math.round(share * 0.92);
+                    });
+                }
+            }
+
+            addHistory('topup', 'Penyesuaian Total Portofolio', newTotal);
+            saveAppData();
+            renderPortfolio();
+            showToast('Total saldo diatur ke ' + formatCurrency(newTotal, true));
+        }
+
+        function openAssetEditorModal(assetId) {
+            const delBtn = document.getElementById('editorDeleteBtn');
+            const idEl = document.getElementById('editorAssetId');
+            const nameEl = document.getElementById('editorAssetName');
+            const catEl = document.getElementById('editorAssetCategory');
+            const initEl = document.getElementById('editorAssetInitial');
+            const curEl = document.getElementById('editorAssetCurrent');
+
+            if (assetId) {
+                const asset = appState.assets.find(function (a) { return a && a.id === assetId; });
+                if (!asset) return;
+                setTextSafe('editorModalTitle', 'Edit Aset Portofolio');
+                if (idEl) idEl.value = asset.id;
+                if (nameEl) nameEl.value = asset.name;
+                if (catEl) catEl.value = asset.category;
+                if (initEl) initEl.value = asset.initial;
+                if (curEl) curEl.value = asset.current;
+                if (delBtn) delBtn.classList.remove('hidden');
+            } else {
+                setTextSafe('editorModalTitle', 'Tambah Aset Baru');
+                if (idEl) idEl.value = '';
+                if (nameEl) nameEl.value = '';
+                if (catEl) catEl.value = 'Pasar Uang';
+                if (initEl) initEl.value = 5000000;
+                if (curEl) curEl.value = 5250000;
+                if (delBtn) delBtn.classList.add('hidden');
+            }
+            openModal('assetEditorModal');
+        }
+
+        function saveAssetEditor(e) {
+            e.preventDefault();
+            const id = (document.getElementById('editorAssetId') || {}).value || '';
+            const name = ((document.getElementById('editorAssetName') || {}).value || '').trim();
+            const category = (document.getElementById('editorAssetCategory') || {}).value || 'Pasar Uang';
+            const initial = Math.max(0, Number((document.getElementById('editorAssetInitial') || {}).value) || 0);
+            const current = Math.max(0, Number((document.getElementById('editorAssetCurrent') || {}).value) || 0);
+
+            if (!name) return;
+
+            if (id) {
+                const target = appState.assets.find(function (a) { return a && a.id === id; });
+                if (target) {
+                    target.name = name;
+                    target.category = category;
+                    target.initial = initial;
+                    target.current = current;
+                }
+            } else {
+                appState.assets.push({
+                    id: 'a-' + Date.now(),
+                    name: name,
+                    category: category,
+                    initial: initial,
+                    current: current,
+                    nav: 1650
+                });
+            }
+
+            saveAppData();
+            renderPortfolio();
+            closeModal('assetEditorModal');
+            showToast('Data aset disimpan');
+        }
+
+        function deleteEditingAsset() {
+            const id = (document.getElementById('editorAssetId') || {}).value || '';
+            appState.assets = appState.assets.filter(function (a) { return a && a.id !== id; });
+            saveAppData();
+            renderPortfolio();
+            closeModal('assetEditorModal');
+            showToast('Aset dihapus');
+        }
+
+        function updateSetting(key, val) {
+            appState[key] = val;
+            saveAppData();
+            applyThemeAndBranding();
+            renderPortfolio();
+            calculateProjection();
+        }
+
+        function setAppNamePreset(name) {
+            const inp = document.getElementById('inputAppName');
+            if (inp) inp.value = name;
+            updateSetting('appName', name);
+        }
+
+        function setAccentColor(hex) {
+            updateSetting('accentColor', hex);
+        }
+
+        function toggleDarkMode() {
+            updateSetting('darkMode', !appState.darkMode);
+        }
+
+        function toggleMaskBalance() {
+            appState.maskBalance = !appState.maskBalance;
+            saveAppData();
+            renderPortfolio();
+        }
+
+        function addHistory(type, title, amount) {
+            const now = new Date();
+            const months = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+            const dateStr =
+                String(now.getDate()).padStart(2, '0') + ' ' +
+                months[now.getMonth()] + ' ' +
+                now.getFullYear() + ', ' +
+                String(now.getHours()).padStart(2, '0') + ':' +
+                String(now.getMinutes()).padStart(2, '0');
+
+            appState.history.unshift({
+                id: 'h-' + Date.now(),
+                type: type,
+                title: title,
+                amount: amount,
+                date: dateStr
+            });
+            if (appState.history.length > 25) appState.history.pop();
+        }
+
+        function openHistoryModal() {
+            const list = document.getElementById('historyList');
+            if (!list) return;
+            list.innerHTML = '';
+
+            if (!appState.history.length) {
+                list.innerHTML = '<p style="text-align:center;font-size:12px;color:var(--text-muted);padding:16px 0;">Belum ada riwayat transaksi.</p>';
+            } else {
+                appState.history.forEach(function (item) {
+                    const isTopup = item.type === 'topup';
+                    const row = document.createElement('div');
+                    row.className = 'legend-row';
+                    row.innerHTML =
+                        '<div style="min-width:0;">' +
+                            '<div style="font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escapeHtml(item.title) + '</div>' +
+                            '<div style="font-size:10px;color:var(--text-muted);margin-top:2px;">' + escapeHtml(item.date) + '</div>' +
+                        '</div>' +
+                        '<strong style="color:' + (isTopup ? '#10b981' : '#d97706') + ';flex-shrink:0;">' +
+                            (isTopup ? '+' : '-') + formatCurrency(item.amount, true) +
+                        '</strong>';
+                    list.appendChild(row);
+                });
+            }
+            openModal('historyModal');
+        }
+
+        function switchTab(tabName) {
+            const tabs = ['home', 'portofolio', 'proyeksi', 'profil'];
+            tabs.forEach(function (t) {
+                const panel = document.getElementById('tab-' + t);
+                const nav = document.getElementById('nav-' + t);
+                if (panel) panel.classList.toggle('active', t === tabName);
+                if (nav) nav.classList.toggle('active', t === tabName);
+            });
+            if (tabName === 'profil') backToProfilMenu();
+            if (tabName === 'proyeksi') calculateProjection();
+            const scroller = document.getElementById('mainScroll');
+            if (scroller) scroller.scrollTop = 0;
+        }
+
+        function openProfilSubView(viewId) {
+            ['profilMenuView', 'managePortfolioView', 'appearanceView', 'pinSecurityView'].forEach(function (id) {
+                const el = document.getElementById(id);
+                if (el) el.classList.toggle('hidden', id !== viewId);
+            });
+            const scroller = document.getElementById('mainScroll');
+            if (scroller) scroller.scrollTop = 0;
+        }
+
+        function backToProfilMenu() {
+            openProfilSubView('profilMenuView');
+        }
+
+        function openModal(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.add('open');
+        }
+
+        function closeModal(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.remove('open');
+        }
+
+        function confirmResetAll() {
+            appState = JSON.parse(JSON.stringify(DEFAULT_DATA));
+            SafeStorage.remove(PIN_STORAGE_KEY);
+            saveAppData();
+            safeRenderAll();
+            closeModal('resetModal');
+            backToProfilMenu();
+            switchTab('home');
+            initPinGate('create');
+            showToast('Data & PIN dikembalikan ke awal');
+        }
+
+        function escapeHtml(str) {
+            const div = document.createElement('div');
+            div.textContent = String(str || '');
+            return div.innerHTML;
+        }
+
+        function updateLiveClock() {
+            try {
+                const now = new Date();
+                const hh = String(now.getHours()).padStart(2, '0');
+                const mm = String(now.getMinutes()).padStart(2, '0');
+                setTextSafe('statusClock', hh + ':' + mm);
+            } catch (err) {
+                // Ignore clock error
+            }
+        }
+
+        function safeRenderAll() {
+            try {
+                applyThemeAndBranding();
+            } catch (err) {
+                console.warn('Theme render fallback:', err);
+            }
+            try {
+                renderPortfolio();
+            } catch (err) {
+                console.warn('Portfolio render fallback:', err);
+            }
+            try {
+                calculateProjection();
+            } catch (err) {
+                console.warn('Projection render fallback:', err);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            loadAppData();
+            safeRenderAll();
+            updateLiveClock();
+            initPinGate();
+            setInterval(updateLiveClock, 30000);
+        });
+    </script>
+</body>
+</html>
